@@ -146,11 +146,11 @@ class _ColorWidget extends StatefulWidget {
 
 class _ColorWidgetState extends State<_ColorWidget> {
 
-  double age = 30;
+  double age = 50;
 
   Widget _buildCode(BuildContext context){
     return Code("""
-double age = 30;  
+double age = 50;  
 
 Expanded(
   child: NeumorphicSlider(
