@@ -48,7 +48,7 @@ class _PageState extends State<_Page> {
       padding: EdgeInsets.all(8),
       child: Scaffold(
         appBar: TopBar(
-          title: "Progress",
+          title: "IndeterminateProgress",
         ),
         backgroundColor: Colors.transparent,
         body: SingleChildScrollView(
